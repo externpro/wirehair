@@ -7,8 +7,7 @@
       "binaryDir": "${sourceDir}/_bld-${presetName}",
       "cacheVariables": {
         "DONT_INSTALL_PYTHON": true,
-        "MARCH_NATIVE": "OFF",
-        "CMAKE_EXPERIMENTAL_GENERATE_SBOM": "ca494ed3-b261-4205-a01f-603c95e4cae0"
+        "MARCH_NATIVE": "OFF"
       }
     }
   ],
